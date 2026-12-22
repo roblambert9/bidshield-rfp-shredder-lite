@@ -1,0 +1,5 @@
+req_id,source_doc,pdf_page,keyword,requirement_text,owner,status,response_page,notes
+REQ-001,sample_rfp.pdf,1,SHALL,The contractor shall deliver the final report within 30 calendar days of award.,,Not started,,
+REQ-002,sample_rfp.pdf,1,MUST,Offerors must submit pricing in a separate PDF file labeled Volume II.,,Not started,,
+REQ-003,sample_rfp.pdf,2,MUST NOT,The vendor must not transmit solicitation attachments to public cloud services.,,Not started,,
+REQ-004,sample_rfp.pdf,2,IS REQUIRED,A signed SF-1449 cover sheet is required with every proposal submission.,,Not started,,
